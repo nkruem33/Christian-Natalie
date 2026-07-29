@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christian ?? Natalie</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="theme-color" content="#b3002d">
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <div class="card">
+
+        <h1>?? Christian & Natalie ??</h1>
+
+        <p class="subtitle">
+            Countdown bis<br>
+            <strong>04. August 2026 · 19:00 Uhr</strong>
+        </p>
+
+        <div class="countdown">
+
+            <div class="time-box">
+                <span id="days">0</span>
+                <small>Tage</small>
+            </div>
+
+            <div class="time-box">
+                <span id="hours">0</span>
+                <small>Std.</small>
+            </div>
+
+            <div class="time-box">
+                <span id="minutes">0</span>
+                <small>Min.</small>
+            </div>
+
+            <div class="time-box">
+                <span id="seconds">0</span>
+                <small>Sek.</small>
+            </div>
+
+        </div>
+
+        <div class="progress">
+
+            <div id="progress-bar"></div>
+
+        </div>
+
+        <p class="message">
+            Jede Sekunde mit dir ist ein Geschenk ??
+        </p>
+
+        <button id="musicButton">
+            ?? Musik starten
+        </button>
+
+        <button id="shareButton">
+            ?? Countdown teilen
+        </button>
+
+    </div>
+
+</div>
+
+<audio id="player">
+    <source src="music/song.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

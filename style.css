@@ -1,0 +1,135 @@
+{
+    margin0;
+    padding0;
+    box-sizingborder-box;
+    font-familyArial, Helvetica, sans-serif;
+}
+
+body{
+    backgroundurl(imagesbackground.jpg) center centercover no-repeat fixed;
+    min-height100vh;
+    displayflex;
+    justify-contentcenter;
+    align-itemscenter;
+    overflowhidden;
+}
+
+.overlay{
+    width100%;
+    min-height100vh;
+    backgroundrgba(0,0,0,.45);
+    displayflex;
+    justify-contentcenter;
+    align-itemscenter;
+    padding20px;
+}
+
+.card{
+    width100%;
+    max-width420px;
+    backgroundrgba(120,0,25,.30);
+    backdrop-filterblur(16px);
+    border-radius24px;
+    padding30px;
+    text-aligncenter;
+    colorwhite;
+    box-shadow0 12px 40px rgba(0,0,0,.35);
+}
+
+h1{
+    font-size2rem;
+    margin-bottom15px;
+}
+
+.subtitle{
+    color#ffe8ee;
+    margin-bottom30px;
+    line-height1.5;
+}
+
+.countdown{
+    displaygrid;
+    grid-template-columnsrepeat(2,1fr);
+    gap15px;
+    margin-bottom25px;
+}
+
+.time-box{
+    backgroundrgba(255,255,255,.12);
+    border-radius18px;
+    padding20px;
+    transition.3s;
+}
+
+.time-boxhover{
+    transformtranslateY(-3px);
+}
+
+.time-box span{
+    displayblock;
+    font-size2.2rem;
+    font-weightbold;
+}
+
+.time-box small{
+    color#ffd7e0;
+}
+
+.progress{
+    width100%;
+    height12px;
+    backgroundrgba(255,255,255,.15);
+    border-radius20px;
+    overflowhidden;
+    margin25px 0;
+}
+
+#progress-bar{
+    width0%;
+    height100%;
+    backgroundlinear-gradient(90deg,#ff4d6d,#ff99aa);
+    transitionwidth .5s ease;
+}
+
+.message{
+    margin-bottom25px;
+    font-styleitalic;
+}
+
+button{
+    width100%;
+    padding14px;
+    margin-top12px;
+    bordernone;
+    border-radius14px;
+    background#c4003a;
+    colorwhite;
+    font-size1rem;
+    cursorpointer;
+    transition.25s;
+}
+
+buttonhover{
+    background#e10043;
+    transformscale(1.02);
+}
+
+ Schwebende Herzen 
+.heart{
+    positionfixed;
+    bottom-30px;
+    font-size20px;
+    animationfloatUp linear forwards;
+    opacity.8;
+}
+
+@keyframes floatUp{
+    from{
+        transformtranslateY(0);
+        opacity.8;
+    }
+    to{
+        transformtranslateY(-120vh);
+        opacity0;
+    }
+}
